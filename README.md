@@ -86,3 +86,7 @@ GitHub: [@Kyomuhendo-Isihaka](https://github.com/Kyomuhendo-Isihaka)
 ---
 
 > Building practical digital systems for real organizations.
+
+## Pre-release smoke checks
+
+After a staging deployment, open the public service pages, verify the custom 404 response, and confirm that administrative routes require authentication. Check that public pages cannot expose database configuration or shared system settings. Record the deployed revision before promoting changes.
